@@ -1,6 +1,5 @@
 import React from 'react';
 
-export default function page({ params }: { params: { slug: string } }) {
-  console.log(params.slug);
+export default function page() {
   return <div>page </div>;
 }
