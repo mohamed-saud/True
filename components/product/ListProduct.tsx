@@ -41,7 +41,7 @@ const data = [
 export default function ListProduct() {
   /// fetchdata category from the server a
   return (
-    <ul className='grid justify-center items-center grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5  gap-2 w-full'>
+    <ul className='grid justify-center items-center grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5  gap-2 w-full transition'>
       {data.map((product) => (
         <Product
           key={product.id}

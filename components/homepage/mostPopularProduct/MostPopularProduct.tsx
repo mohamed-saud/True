@@ -12,9 +12,7 @@ export default function MostPopularProduct() {
       <SubTitle>
         Proponents of content strategy may shun of dummy copy designers
       </SubTitle>
-      <div>
-        <ListProduct />
-      </div>
+      <ListProduct />
     </div>
   );
 }

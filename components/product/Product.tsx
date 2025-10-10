@@ -20,10 +20,10 @@ interface ProductProps {
 
 export default function Product({ product }: ProductProps) {
   return (
-    <li className=''>
-      <Link href=''>
-        <Card className='border-none shadow-none'>
-          <CardHeader>
+    <li className='transition '>
+      <Link href='/products/1'>
+        <Card className='border-none shadow-none '>
+          <CardHeader className='flex justify-center p-4'>
             <Image
               alt='product image'
               width={200}
@@ -33,7 +33,7 @@ export default function Product({ product }: ProductProps) {
           </CardHeader>
           <CardContent className='gap-1 xl:gap-2.5 grid text-center'>
             <CardTitle className='text-sm'>{product.productName}</CardTitle>
-            <CardDescription className='text-xs text-gray-500 xl:text-xl'>
+            <CardDescription className='text-xs text-gray-500 xl:text-sm'>
               {product.phone}
             </CardDescription>
             <p className='text-blue-500'> ${product.price.toLocaleString()}</p>

@@ -13,6 +13,7 @@ import 'swiper/css/pagination';
 import 'swiper/css/scrollbar';
 
 import { Button } from '../../ui/buttons/button';
+import Link from 'next/link';
 export default function HeroCategoriesSlider() {
   return (
     <div className='relative w-full max-w-full bg-gray-100 '>
@@ -48,12 +49,14 @@ export default function HeroCategoriesSlider() {
                 heart.
               </p>
               <div className=' flex gap-4'>
-                <Button
-                  variant='secondary'
-                  size='lg'
-                  className=' uppercase font-semibold bg-blue-400 text-white '>
-                  to shop
-                </Button>
+                <Link href='shop'>
+                  <Button
+                    variant='secondary'
+                    size='lg'
+                    className=' uppercase font-semibold bg-blue-400 text-white '>
+                    to shop
+                  </Button>
+                </Link>
                 <Button
                   variant='outline'
                   size='lg'
@@ -79,12 +82,14 @@ export default function HeroCategoriesSlider() {
                 may find some redeeming value with, wait for it, dummy copy.
               </p>
               <div className=' flex gap-4'>
-                <Button
-                  variant='secondary'
-                  size='lg'
-                  className=' capitalize bg-blue-400 text-white '>
-                  to shop
-                </Button>
+                <Link href='shop'>
+                  <Button
+                    variant='secondary'
+                    size='lg'
+                    className=' uppercase font-semibold bg-blue-400 text-white '>
+                    to shop
+                  </Button>
+                </Link>
                 <Button
                   variant='outline'
                   size='lg'
@@ -111,12 +116,14 @@ export default function HeroCategoriesSlider() {
                 finger.
               </p>
               <div className=' flex gap-4'>
-                <Button
-                  variant='secondary'
-                  size='lg'
-                  className=' capitalize bg-blue-400 text-white '>
-                  to shop
-                </Button>
+                <Link href='shop'>
+                  <Button
+                    variant='secondary'
+                    size='lg'
+                    className=' uppercase font-semibold bg-blue-400 text-white '>
+                    to shop
+                  </Button>
+                </Link>
                 <Button
                   variant='outline'
                   size='lg'
