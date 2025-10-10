@@ -1,6 +1,6 @@
 'use client';
 import Image from 'next/image';
-import React, { use, useState } from 'react';
+import React, { useState } from 'react';
 
 const product = {
   name: 'iPhone 12 Pro Moment Case – Blue',
