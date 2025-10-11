@@ -27,7 +27,7 @@ export default function ProductOverViewSlider() {
   }
   return (
     <div className='product-images   md:flex flex flex-col-reverse md:gap-5  md:flex-row mb-10 md:mb-0 '>
-      <div className='flex md:flex-col  flex-1/2 gap-2   justify-center'>
+      <div className='flex md:flex-col  flex-1/2 gap-2   justify-center mt-[-50px] md:mt-0 relative z-10'>
         {product.images.map((img, index) => (
           <Image
             onClick={() => setCurrentIndex(index)}
