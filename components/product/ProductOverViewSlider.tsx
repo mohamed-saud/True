@@ -27,13 +27,13 @@ export default function ProductOverViewSlider() {
     );
   }
   return (
-    <div className='product-images   md:flex flex flex-col-reverse gap-5  md:flex-row mb-10 md:mb-0 '>
+    <div className='product-images   md:flex flex flex-col-reverse md:gap-5  md:flex-row mb-10 md:mb-0 '>
       <div className='flex md:flex-col  flex-1/2 gap-2   justify-center'>
         {product.images.map((img, index) => (
           <Image
             onClick={() => setCurrentIndex(index)}
             key={index}
-            className='object-cover cursor-pointer md:w-auto md:h-auto'
+            className='object-cover cursor-pointer  w-auto h-auto'
             src={img}
             alt='product'
             width={100}
@@ -42,7 +42,7 @@ export default function ProductOverViewSlider() {
           />
         ))}
       </div>
-      <div className='flex flex-1/1 max-h-[550px] h-[500px] md:w-[400px] relative md:w-[500px]  '>
+      <div className='flex flex-1/1 max-h-[550px] h-[500px] relative md:w-[500px]  '>
         <button
           onClick={handlePrevClick}
           className=' cursor-pointer'>

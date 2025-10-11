@@ -4,7 +4,7 @@ import Link from 'next/link';
 import ProductOverViewSlider from './ProductOverViewSlider';
 function ProductOvarview() {
   return (
-    <div className='md:grid md:grid-cols-[auto_minmax(auto,_1fr)] md:py-5  md:gap-10 relative px-5  '>
+    <div className='md:grid md:grid-cols-[auto_minmax(auto,_1fr)] md:py-5  md:gap-10 relative px-5 border-b border-gray-200 md:mb-5 md:pb-5 '>
       <ProductOverViewSlider />
       <div className='h-full flex-1/1 '>
         <div className='flex flex-col gap-5 md:sticky md:top-30 '>

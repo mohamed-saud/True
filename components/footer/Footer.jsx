@@ -2,7 +2,7 @@ import Logo from '../layouts/Logo';
 
 function Footer() {
   return (
-    <footer className='mb-20 px-5 md:mb-0 w-full bg-white text-center text-sm text-muted-foreground backdrop-blur-sm mt-auto'>
+    <footer className='mb-15 px-5 md:mb-0 w-full bg-white text-center text-sm text-muted-foreground backdrop-blur-sm mt-auto'>
       <div className=' container mx-auto flex flex-col items-center justify-between gap-4 py-10 md:flex-row'>
         <div className='flex justify-between  gap-4 w-full items-center  text-xs'>
           <Logo className='' />
