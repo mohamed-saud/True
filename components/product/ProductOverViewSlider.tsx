@@ -41,7 +41,7 @@ export default function ProductOverViewSlider() {
           />
         ))}
       </div>
-      <div className='flex flex-1/1 max-h-[550px] h-[500px] relative md:w-[500px]  '>
+      <div className='flex flex-1/1 max-h-[500px] h-[500px] relative md:w-[500px]  '>
         <button
           onClick={handlePrevClick}
           className=' cursor-pointer'>

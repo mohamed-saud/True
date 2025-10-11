@@ -4,7 +4,7 @@ import ListProduct from '@/components/product/ListProduct';
 
 export default async function Page() {
   return (
-    <div className='md:mt-[90px]'>
+    <div className='md:mt-[90px] mt-10'>
       <div className='container m-auto flex flex-col gap-10 md:mb-20 '>
         <ProductOverview />
         <div className='related-products flex flex-col  px-5'>
