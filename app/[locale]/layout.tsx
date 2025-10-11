@@ -3,7 +3,6 @@ import { NextIntlClientProvider, hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { Geist, Geist_Mono } from 'next/font/google';
-// @ts-ignore
 import './globals.css';
 // import useTextDirection from '@/hooks/useTextDirection';
 import getTextDirection from '@/utils/getTextDirection';

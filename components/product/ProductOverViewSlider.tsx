@@ -1,5 +1,4 @@
 'use client';
-import { cn } from '@/lib/utils';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
 import React, { useState } from 'react';
